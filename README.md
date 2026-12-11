@@ -1,6 +1,6 @@
 # NavLab — Local LLM Benchmarking for Safe 3D Robot Navigation
 
-NavLab is a Windows-first research platform that evaluates how small, freely licensed local language models interpret natural-language robot-navigation instructions. The model translates the request into a strict task schema; it never controls motion. Deterministic A*, independent route validation, and a backend-authoritative simulator decide every movement.
+NavLab is a research platform that evaluates how small, freely licensed local language models interpret natural-language robot-navigation instructions. The model translates the request into a strict task schema; it never controls motion. Deterministic A*, independent route validation, and a backend-authoritative simulator decide every movement.
 
 ![NavLab 3D simulator](reports/ui-verification.png)
 
